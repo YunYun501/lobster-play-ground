@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-02-16T13:14:19.489713",
+  "report_generated": true,
+  "report_file": "test_results/integration\\integration_report.md",
+  "components_integrated": [
+    "starcraft",
+    "rl_algorithms",
+    "financial_analysis",
+    "reporting",
+    "monitoring"
+  ],
+  "success": true
+}

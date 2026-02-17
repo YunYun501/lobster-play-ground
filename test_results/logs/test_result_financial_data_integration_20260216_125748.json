@@ -1,0 +1,13 @@
+{
+  "test_id": "financial_data_integration",
+  "category": "analysis_skills",
+  "phase": "financial_analysis",
+  "score": 70,
+  "metrics": {
+    "sse_file_count": 10,
+    "sse_directory_exists": true
+  },
+  "feedback": "SSE data directory found with 10 files; Key file found: fetch_sse_data.py; Key file found: sse_2024_12_report.xlsx",
+  "timestamp": "2026-02-16T12:57:48.185858",
+  "duration_seconds": 0.0
+}

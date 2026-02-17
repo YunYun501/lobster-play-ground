@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-02-16T13:14:19.480208",
+  "algorithm": "DQN",
+  "training_episodes": 5,
+  "test_results": [
+    594.4539999999965,
+    705.559999999994
+  ],
+  "average_reward": 650.0069999999953,
+  "success": true
+}

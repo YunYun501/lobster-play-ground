@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test StarCraft Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+        
+        h1 {
+            color: #ffcc00;
+            text-align: center;
+        }
+        
+        .test-info {
+            background: #222;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        canvas {
+            border: 2px solid #333;
+            display: block;
+            margin: 0 auto;
+            background: #0a0a1a;
+        }
+        
+        .instructions {
+            margin-top: 20px;
+            padding: 15px;
+            background: #222;
+            border-radius: 10px;
+        }
+        
+        .key {
+            display: inline-block;
+            background: #333;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin: 0 2px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test: StarCraft Game - Unit Selection</h1>
+    
+    <div class="test-info">
+        <h3>Test Instructions:</h3>
+        <ol>
+            <li>Try to left-click on a worker unit (yellow circle with 👷 icon)</li>
+            <li>Try to left-click on a marine unit (blue circle with 🔫 icon)</li>
+            <li>Try to drag a selection box around multiple units</li>
+            <li>Right-click to move selected units</li>
+        </ol>
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    
+    <div class="instructions">
+        <h3>Controls:</h3>
+        <ul>
+            <li><span class="key">Left Click</span> - Select units</li>
+            <li><span class="key">Drag</span> - Select multiple units</li>
+            <li><span class="key">Right Click</span> - Move selected units</li>
+            <li><span class="key">1-5</span> - Select unit types</li>
+            <li><span class="key">P</span> - Pause game</li>
+            <li><span class="key">+/-</span> - Change game speed</li>
+        </ul>
+    </div>
+    
+    <script src="game.js"></script>
+    
+    <script>
+        // Override alert to use console.log instead
+        window.alert = function(message) {
+            console.log("Alert:", message);
+        };
+        
+        console.log("Test game loaded. Try selecting units!");
+    </script>
+</body>
+</html>
