@@ -1,2 +1,0 @@
-# StarCraft RL Agent Project
-
